@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="She Can Foundation — empowering women and girls through education, skills, and opportunity." />
+  <title>She Can Foundation — Empowering Women &amp; Girls</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Lora:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>" />
+</head>
+<body>
+
+  <!-- ===== Preloader ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-flower">🌸</div>
+    <p>She Can Foundation</p>
+  </div>
+
+  <!-- ===== Scroll progress bar ===== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== Cursor glow ===== -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">🌸</span>
+        <span>She Can <strong>Foundation</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#impact">Impact</a>
+        <a href="#programs">Programs</a>
+        <a href="#join" class="nav-cta">Join Us</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Home / Hero ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="aurora" aria-hidden="true"></div>
+    <div class="petals" id="petals" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Empowering women &amp; girls since 2015</p>
+        <h1>Because <span class="grad shimmer">she can</span><br><span class="rotator" id="rotator" aria-label="change the world"></span></h1>
+        <p class="lead">
+          We help women and girls unlock education, skills, and confidence — so every dream
+          gets a fair chance, free from fear or judgment.
+        </p>
+        <div class="hero-actions">
+          <a href="#join" class="btn btn-primary">Volunteer / Join Us</a>
+          <a href="#about" class="btn btn-ghost">Learn More</a>
+        </div>
+        <div class="hero-trust">
+          <div><strong>10k+</strong><span>Lives touched</span></div>
+          <div><strong>120+</strong><span>Volunteers</span></div>
+          <div><strong>32</strong><span>Communities</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="blob"></div>
+        <!-- One Image -->
+        <img
+          class="hero-img"
+          src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=80'"
+          alt="Smiling young women learning together"
+          loading="eager"
+        />
+        <div class="floating-card card-a">🎓 <span>Education first</span></div>
+        <div class="floating-card card-b">💪 <span>Skills for life</span></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">▾</a>
+    <svg class="wave" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,64 C240,110 480,10 720,40 C960,70 1200,120 1440,60 L1440,110 L0,110 Z" fill="#ffffff"></path>
+    </svg>
+  </section>
+
+  <!-- ===== Values marquee ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Education</span><span>✦</span><span>Confidence</span><span>✦</span><span>Equality</span><span>✦</span>
+      <span>Opportunity</span><span>✦</span><span>Mentorship</span><span>✦</span><span>Empowerment</span><span>✦</span>
+      <span>Education</span><span>✦</span><span>Confidence</span><span>✦</span><span>Equality</span><span>✦</span>
+      <span>Opportunity</span><span>✦</span><span>Mentorship</span><span>✦</span><span>Empowerment</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- ===== About ===== -->
+  <section class="about section" id="about">
+    <div class="container about-inner">
+      <div class="about-img reveal">
+        <img
+          src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=80"
+          onerror="this.src='https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80'"
+          alt="A mentor guiding a student"
+          loading="lazy"
+        />
+        <div class="about-badge">
+          <strong>9 yrs</strong>
+          <span>of impact</span>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <p class="kicker">Who we are</p>
+        <h2>An NGO built on one simple belief.</h2>
+        <p>
+          At <strong>She Can Foundation</strong>, we believe opportunity should never depend on where
+          a girl is born. We create safe spaces where women and girls can learn without fear of
+          rejection or unrealistic expectations — and discover just how much they are capable of.
+        </p>
+        <ul class="about-list">
+          <li><span>✔</span> Free education &amp; mentorship programs</li>
+          <li><span>✔</span> Vocational and digital skills training</li>
+          <li><span>✔</span> Health, safety &amp; confidence workshops</li>
+          <li><span>✔</span> A community that believes in second chances</li>
+        </ul>
+        <a href="#join" class="btn btn-primary">Become a Volunteer</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Impact / Counters ===== -->
+  <section class="impact section" id="impact">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker light">Our impact</p>
+        <h2>Small steps, lasting change.</h2>
+      </div>
+      <div class="stats">
+        <div class="stat reveal"><span class="num" data-target="10250">0</span><p>Women &amp; girls supported</p></div>
+        <div class="stat reveal"><span class="num" data-target="320">0</span><p>Scholarships granted</p></div>
+        <div class="stat reveal"><span class="num" data-target="120">0</span><p>Active volunteers</p></div>
+        <div class="stat reveal"><span class="num" data-target="32">0</span><p>Communities reached</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Programs ===== -->
+  <section class="programs section" id="programs">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">What we do</p>
+        <h2>Programs that open doors.</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal tilt"><span class="card-glow" aria-hidden="true"></span>
+          <div class="card-icon">📚</div>
+          <h3>Learn &amp; Grow</h3>
+          <p>After-school tutoring and scholarships that keep girls in school and dreaming big.</p>
+        </article>
+        <article class="card reveal tilt"><span class="card-glow" aria-hidden="true"></span>
+          <div class="card-icon">💻</div>
+          <h3>Skill It Up</h3>
+          <p>Digital, vocational, and entrepreneurship training for real, income-ready skills.</p>
+        </article>
+        <article class="card reveal tilt"><span class="card-glow" aria-hidden="true"></span>
+          <div class="card-icon">🤝</div>
+          <h3>Mentor Circles</h3>
+          <p>One-to-one mentorship pairing women leaders with girls who need a guiding hand.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="testimonials section" id="stories">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">In their words</p>
+        <h2>Stories that keep us going.</h2>
+      </div>
+
+      <div class="quote-wrap reveal">
+        <div class="quote-track" id="quoteTrack">
+          <figure class="quote">
+            <div class="quote-mark">“</div>
+            <blockquote>The scholarship didn't just pay my fees — it told me I was worth investing in. Today I'm the first woman engineer in my village.</blockquote>
+            <figcaption><strong>Aisha, 21</strong><span>Engineering student</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="quote-mark">“</div>
+            <blockquote>I joined a mentor circle scared and silent. A year later I run my own tailoring business and employ two women.</blockquote>
+            <figcaption><strong>Meera, 29</strong><span>Entrepreneur</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="quote-mark">“</div>
+            <blockquote>Volunteering here changed me as much as the girls I teach. This is hope you can actually hold.</blockquote>
+            <figcaption><strong>Daniel, 34</strong><span>Volunteer mentor</span></figcaption>
+          </figure>
+        </div>
+        <div class="quote-dots" id="quoteDots" role="tablist" aria-label="Choose a story"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Join / Volunteer CTA ===== -->
+  <section class="join section" id="join">
+    <div class="container join-inner reveal">
+      <h2>Lend your time. Change a life.</h2>
+      <p>Whether you have an hour or a heart full of hope — there's a place for you here.</p>
+      <button class="btn btn-light" id="openJoin">Volunteer / Join Us</button>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo logo-light">
+          <span class="logo-mark">🌸</span>
+          <span>She Can <strong>Foundation</strong></span>
+        </a>
+        <p class="footer-tag">Empowering women &amp; girls to rise, lead, and thrive.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#join">Join Us</a>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <a href="mailto:hello@shecanfoundation.org">hello@shecanfoundation.org</a>
+        <a href="tel:+10000000000">+1 (000) 000-0000</a>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> She Can Foundation. Made with 💜 for every girl with a dream.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Back to top ===== -->
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- ===== Volunteer Modal ===== -->
+  <div class="modal" id="joinModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box reveal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <h3 id="modalTitle">Join the movement 🌸</h3>
+      <p class="modal-sub">Fill in your details and our team will reach out within 48 hours.</p>
+      <form id="joinForm" novalidate>
+        <label>Full name
+          <input type="text" name="name" required placeholder="Jane Doe" />
+        </label>
+        <label>Email
+          <input type="email" name="email" required placeholder="jane@email.com" />
+        </label>
+        <label>How would you like to help?
+          <select name="role">
+            <option>Mentoring</option>
+            <option>Teaching &amp; tutoring</option>
+            <option>Fundraising</option>
+            <option>Events &amp; outreach</option>
+            <option>Wherever I'm needed</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Submit application</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
